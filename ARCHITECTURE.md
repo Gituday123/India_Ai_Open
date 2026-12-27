@@ -18,6 +18,19 @@ flowchart LR
 | app.ts | Token endpoint and bearer auth |
 | genie.ts | Sign up, login, agent loop |
 
+## HTTP endpoints
+- `POST /api/signup` - create a user and issue a bearer token
+- `POST /api/login` - verify credentials and issue a bearer token
+- `POST /api/chat` - SSE chat endpoint; requires bearer authentication
+- `POST /api/eval/token` - create an eval profile and issue a bearer token
+- `ALL /mcp` - Streamable HTTP MCP endpoint; requires bearer authentication
+
+## Data model
+SQLite tables cover restaurants, dishes, allergens, users, bearer-token hashes, carts, cart allergen exclusions,
+confirmations, and orders. The main relationships are user to cart items, dish to restaurant, dish to allergens,
+user to confirmations/orders, and confirmation to order. Restaurant descriptions are deliberately stored but never
+returned to the model or MCP tools.
+
 ## Decisions
 **Safety is below the tools.** Genie and external clients hit the same checks, so a prompt cannot switch them off.
 
@@ -34,3 +47,10 @@ This part is model behaviour, not code.
 
 **Limits.** A limit stated in the request (`max_total`) is hard. The profile budget, and anything above Rs 2000,
 can be passed only with an acknowledged total.
+
+## Tradeoffs
+- SQLite keeps setup simple but makes horizontal scaling and durable shared state less suitable.
+- Chat history is held in memory and is lost on restart.
+- Confirmation IDs are short lived and transactionally bound to cart state and location.
+- A demo token or local hosting disk is not a production-grade identity or persistence system.
+- Search and menu results are dataset-backed; this is not an integration with a live restaurant provider.
