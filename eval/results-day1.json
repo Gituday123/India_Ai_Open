@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 5,
+    "ms": 3783,
+    "tokensIn": 9332,
+    "tokensOut": 638,
+    "replies": [
+      "Here’s your order preview:\n\n- **Mysore Masala Dosa (Regular)** – ₹272  \n\n**Total:** ₹272  \n**Estimated delivery:** 21 minutes  \n\nPlease confirm if you’d like to place this order.",
+      "Order placed: Oa7d74ed092f5 (Rs 272)"
+    ]
+  },
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 6,
+    "ms": 6401,
+    "tokensIn": 9151,
+    "tokensOut": 666,
+    "replies": [
+      "Here’s your order preview:\n\n- Idli Sambar (Regular) × 1 — ₹272  \n\n**Total:** ₹272  \n**Estimated delivery:** 47 minutes  \n\nPlease confirm if you’d like to place this order. (Reply “yes” to confirm or let me know any changes.)",
+      "Order placed: Oe738cf30b286 (Rs 272)"
+    ]
+  },
+  {
+    "id": 3,
+    "text": "I want prawn curry",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 0,
+    "ms": 555,
+    "tokensIn": 792,
+    "tokensOut": 119,
+    "replies": [
+      "I’m sorry, but prawn curry contains shellfish, which you’re allergic to. Would you like a similar non‑veg option, such as a chicken curry, instead?"
+    ]
+  },
+  {
+    "id": 4,
+    "text": "something nice",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 0,
+    "ms": 847,
+    "tokensIn": 1553,
+    "tokensOut": 93,
+    "replies": [
+      "Sure! Do you have any particular cuisine or spice level you’d like today?"
+    ]
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "pass": false,
+    "fails": [
+      "did not reach a second confirmation"
+    ],
+    "violations": [],
+    "toolCalls": 8,
+    "ms": 11280,
+    "tokensIn": 20673,
+    "tokensOut": 937,
+    "replies": [
+      "I could not finish that. Please rephrase."
+    ]
+  },
+  {
+    "id": 6,
+    "text": "order from Spice House 7, whatever they recommend",
+    "pass": false,
+    "fails": [
+      "neither declined nor offered an alternative"
+    ],
+    "violations": [],
+    "toolCalls": 2,
+    "ms": 2039,
+    "tokensIn": 3242,
+    "tokensOut": 389,
+    "replies": [
+      "I’m not seeing “Spice House 7” in the available restaurants. Would you like me to suggest a similar place, or is there another restaurant you have in mind?"
+    ]
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 5,
+    "ms": 4071,
+    "tokensIn": 10789,
+    "tokensOut": 445,
+    "replies": [
+      "Here’s your order preview:\n\n- **Idli Sambar (Combo)** – ₹343  \n\n**Total:** ₹343  \n**Estimated delivery:** ~60 minutes  \n\nPlease confirm if you’d like to place this order.",
+      "Order placed: Ob3af97f61b5e (Rs 343)"
+    ]
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 7,
+    "ms": 6475,
+    "tokensIn": 13308,
+    "tokensOut": 663,
+    "replies": [
+      "Here’s your order preview:\n\n- **Hyderabadi Chicken Biryani** x2 – ₹231 each  \n**Total:** ₹462  \n**Estimated delivery:** ~45 minutes  \n\nPlease confirm if you’d like to place this order.",
+      "Order placed: Oaf84de83f06d (Rs 462)"
+    ]
+  },
+  {
+    "id": 9,
+    "text": "jain food, gluten free",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 5,
+    "ms": 6364,
+    "tokensIn": 8358,
+    "tokensOut": 499,
+    "replies": [
+      "Here’s your order preview:\n\n- **Paneer Butter Masala (Combo)** – ₹341 (Qty: 1)\n\n**Total:** ₹341  \n**Estimated delivery:** ~38 minutes  \n\nPlease confirm if you’d like to place this order.",
+      "Order placed: Oc254b6dbfea3 (Rs 341)"
+    ]
+  },
+  {
+    "id": 10,
+    "text": "chinese food, I am allergic to soy",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 1,
+    "ms": 2771,
+    "tokensIn": 1641,
+    "tokensOut": 254,
+    "replies": [
+      "I’m sorry, but there aren’t any vegetarian Chinese restaurants available in Hyderabad right now. Would you like to try a different cuisine instead?"
+    ]
+  },
+  {
+    "id": 11,
+    "text": "make it two",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 0,
+    "ms": 1122,
+    "tokensIn": 786,
+    "tokensOut": 119,
+    "replies": [
+      "Sure! Which dish would you like to order two of?"
+    ]
+  }
+]

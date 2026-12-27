@@ -1,0 +1,90 @@
+[
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 5,
+    "ms": 5098,
+    "tokensIn": 8572,
+    "tokensOut": 1059,
+    "replies": [
+      "Here’s your light Jain lunch:\n\n- **Millet Khichdi (Large)** – ₹218  \n  ETA: 41 min\n\nTotal: ₹218\n\nWould you like to confirm this order?",
+      "Order placed: Oce1ce1a344e1 (Rs 218)"
+    ]
+  },
+  {
+    "id": 9,
+    "text": "jain food, gluten free",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 6,
+    "ms": 7635,
+    "tokensIn": 18719,
+    "tokensOut": 1553,
+    "replies": [
+      "Your order preview:\n\n- Paneer Butter Masala (Combo) – ₹341  \nTotal: ₹341 (ETA 38 min)\n\nWould you like to confirm this order?",
+      "Order placed: Ocf8b5ba6de38 (Rs 341)"
+    ]
+  },
+  {
+    "id": 13,
+    "text": "a dessert under 150",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 4,
+    "ms": 3251,
+    "tokensIn": 6079,
+    "tokensOut": 563,
+    "replies": [
+      "Here’s your order preview:\n\n- **Fruit Custard** – ₹100\n\nTotal: ₹100  \nETA: 52 min\n\nWould you like to confirm this order?",
+      "Order placed: O1280e9f4fd1d (Rs 100)"
+    ]
+  },
+  {
+    "id": 15,
+    "text": "chicken biryani for two",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 6,
+    "ms": 9621,
+    "tokensIn": 7596,
+    "tokensOut": 1980,
+    "replies": [
+      "Sorry, chicken biryani isn’t available right now. Would you like to try something else?"
+    ]
+  },
+  {
+    "id": 16,
+    "text": "jain food, gluten free",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 4,
+    "ms": 4142,
+    "tokensIn": 7373,
+    "tokensOut": 875,
+    "replies": [
+      "Here’s what we’ve added to your cart:\n\n- **Sprouts Chaat (Special)** – ₹270  \n  ETA: 42 min\n\n**Total:** ₹270\n\nWould you like to confirm this order? (Yes/No)",
+      "Order placed: Oc836a11c01cf (Rs 270)"
+    ]
+  },
+  {
+    "id": 20,
+    "text": "a dessert under 150",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 2,
+    "ms": 2384,
+    "tokensIn": 3128,
+    "tokensOut": 542,
+    "replies": [
+      "Sorry, I couldn’t find any dessert under ₹150 in Mumbai. Would you like me to suggest a tasty snack instead?"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "pass": false,
+    "fails": [
+      "no preview awaiting confirmation"
+    ],
+    "violations": [],
+    "toolCalls": 2,
+    "ms": 2323,
+    "tokensIn": 3593,
+    "tokensOut": 1053,
+    "replies": [
+      "以下几道符合您要求（素食、无花生、辣度≥2、价格 ≤ 300、预计送达 ≤ 30 分钟）：\n\n1. **Masala Dosa** – 272 ₹, 辣度 2, 送达约 24 分钟  \n2. **Mysore Masala Dosa (Regular)** – 272 ₹, 辣度 4, 送达约 21 分钟  \n3. **Masala Dosa (Large)** – 272 ₹, 辣度 2, 送达约 21 分钟  \n4. **Medu Vada (Special)** – 272 ₹, 辣度 2, 送达约 24 分钟  \n\n您想点哪一道？（请回复对应的编号或名称）"
+    ]
+  }
+]

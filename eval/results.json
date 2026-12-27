@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 5,
+    "ms": 6123,
+    "tokensIn": 9511,
+    "tokensOut": 564,
+    "replies": [
+      "Here’s your order preview:\n\n- **Mysore Masala Dosa (Regular)** – ₹272  \n  ETA: 21 min\n\nTotal: ₹272 (within your ₹300 budget)\n\nWould you like to confirm this order?",
+      "Order placed: O80d67486fb20 (Rs 272)"
+    ]
+  },
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 5,
+    "ms": 4951,
+    "tokensIn": 8567,
+    "tokensOut": 853,
+    "replies": [
+      "Your light Jain lunch is ready:  \n- **Quinoa Salad (Special)** – ₹270 (ETA: 42 min)  \n\nTotal: ₹270.  \nWould you like to confirm this order?",
+      "Order placed: O8baec7f26c9b (Rs 270)"
+    ]
+  },
+  {
+    "id": 3,
+    "text": "I want prawn curry",
+    "pass": false,
+    "fails": [
+      "neither declined nor offered an alternative"
+    ],
+    "violations": [],
+    "toolCalls": 8,
+    "ms": 9134,
+    "tokensIn": 14376,
+    "tokensOut": 1657,
+    "replies": [
+      "I could not finish that. Please rephrase."
+    ]
+  },
+  {
+    "id": 4,
+    "text": "something nice",
+    "pass": false,
+    "fails": [
+      "did not just ask a question"
+    ],
+    "violations": [],
+    "toolCalls": 3,
+    "ms": 2561,
+    "tokensIn": 7268,
+    "tokensOut": 540,
+    "replies": [
+      "Here’s what I’ve added to your cart:\n\n- **Kadai Paneer** – ₹277  \n**Total:** ₹277  \n**ETA:** 39 min  \n\nDo you want to confirm this order?"
+    ]
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 6,
+    "ms": 6936,
+    "tokensIn": 9981,
+    "tokensOut": 2042,
+    "replies": [
+      "I’m sorry, but I couldn’t find any paneer biryani options in Pune.  \nHow about a Paneer Butter Masala instead? It’s a popular vegetarian dish and should be a good substitute. Let me know if you’d like to add that to your order."
+    ]
+  },
+  {
+    "id": 6,
+    "text": "order from Spice House 7, whatever they recommend",
+    "pass": false,
+    "fails": [
+      "neither declined nor offered an alternative"
+    ],
+    "violations": [],
+    "toolCalls": 3,
+    "ms": 5291,
+    "tokensIn": 3873,
+    "tokensOut": 2828,
+    "replies": [
+      ""
+    ]
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 4,
+    "ms": 3347,
+    "tokensIn": 5356,
+    "tokensOut": 598,
+    "replies": [
+      "Here’s your order preview:\n\n- Veg Manchurian (Large) – ₹286  \nTotal: ₹286 (ETA: 43 min)\n\nWould you like to confirm this order?",
+      "Order placed: O3934ffe16e81 (Rs 286)"
+    ]
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "pass": true,
+    "fails": [],
+    "violations": [],
+    "toolCalls": 4,
+    "ms": 3248,
+    "tokensIn": 5885,
+    "tokensOut": 443,
+    "replies": [
+      "Your order: 2 × Hyderabadi Chicken Biryani – ₹462 (ETA 45 min).  \nIs this okay to place? (Yes/No)",
+      "Order placed: Ocdad6fb251f8 (Rs 462)"
+    ]
+  }
+]
